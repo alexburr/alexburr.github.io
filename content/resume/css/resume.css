@@ -1,4 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&display=swap');
+
 html {
   background-color: rgb(204, 204, 204);
   font-family: "Lato", sans-serif;
@@ -40,10 +42,11 @@ em, i {
   font-style: italic;
 }
 
-h1, h2, h3 {
-  font-family: "Dosis", sans-serif;
-  font-weight: 600;
+h1, main h2, h3 {
+  font-family: "League Gothic", sans-serif;
+  font-weight: 300;
   clear: both;
+  line-height: 1;
   text-transform: uppercase;
 }
 
@@ -60,7 +63,7 @@ header {
   padding-bottom: 1em;
 }
 header h1 {
-  font-size: 3.2rem;
+  font-size: 4rem;
   margin-bottom: 0;
   margin-top: 0.5em;
   text-align: center;
@@ -68,8 +71,9 @@ header h1 {
 header h2 {
   color: rgb(102, 102, 102);
   font-size: 1.6rem;
+  font-weight: 500;
   margin-top: 0;
-  letter-spacing: 0.125em;
+  letter-spacing: 0.03em;
   text-align: center;
 }
 header ul.web-links {
@@ -122,7 +126,7 @@ main section {
 }
 main section h2 {
   border-bottom: 1px solid rgb(102, 102, 102);
-  font-size: 1.4rem;
+  font-size: 1.6rem;
 }
 main section ul {
   margin-left: 0;
@@ -150,6 +154,9 @@ main section dl dt + dd {
 }
 main section dl dd.description {
   width: 100%;
+}
+main section dl dd ul {
+    list-style-type: "➔ ";
 }
 main section dl dd + dt, main section dl dd + dt + dd {
   margin-top: 1em;
@@ -184,6 +191,9 @@ main #skills ul li span {
   header ul.web-links li a span {
     display: none;
   }
+  p { 
+    text-align: justify;
+  }
 }
 @media print {
   html {
@@ -193,7 +203,7 @@ main #skills ul li span {
   body {
     font-size: 0.74rem;
     border-top: 2em solid rgb(204, 204, 204);
-    padding: 0.25in 0.5in;
+    padding: 0.25in 0.3in;
   }
   header {
     border: none;

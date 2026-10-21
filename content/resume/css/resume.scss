@@ -1,8 +1,9 @@
-@use 'sass:color';
 @charset "UTF-8"; 
+@use 'sass:color';
 
 // Imports
 @import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&display=swap');
 
 // Variables
 $color-white: rgba(255, 255, 255, 1);
@@ -40,7 +41,7 @@ body {
 	b, strong { font-weight: 600; }
 	em, i { font-style: italic; }
 	
-	h1,h2,h3 { font-family: 'Dosis', sans-serif; font-weight: 600; clear: both; text-transform: uppercase; }
+	h1,h2,h3 { font-family: 'League Gothic', sans-serif; font-weight: 600; clear: both; text-transform: uppercase; }
 
     header, main { background-color: $color-white; max-width: 66em; width: 100%; }
 
