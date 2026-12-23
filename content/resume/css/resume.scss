@@ -1,8 +1,11 @@
-@use 'sass:color';
 @charset "UTF-8"; 
+@use 'sass:color';
 
 // Imports
 @import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:ital,wght@0,1..1000;1,1..1000&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&display=swap');
 
 // Variables
 $color-white: rgba(255, 255, 255, 1);
@@ -16,7 +19,7 @@ $color-copper: #c60;
 
 html { 
        background-color: $color-gray-light; 
-       font-family: 'Lato', sans-serif; 
+       font-family: 'Sofia Sans', sans-serif;
        font-size: 14px;
        padding: 0; 
     }
@@ -40,7 +43,7 @@ body {
 	b, strong { font-weight: 600; }
 	em, i { font-style: italic; }
 	
-	h1,h2,h3 { font-family: 'Dosis', sans-serif; font-weight: 600; clear: both; text-transform: uppercase; }
+	h1,h2,h3 { font-family: 'League Gothic', sans-serif; font-weight: 300; clear: both; text-transform: uppercase; }
 
     header, main { background-color: $color-white; max-width: 66em; width: 100%; }
 
@@ -50,8 +53,10 @@ body {
         flex-direction: column;
         padding-bottom: 1em;
 
-        h1 { font-size: 3.2rem; margin-bottom: 0; margin-top: .5em; text-align: center; }
-        h2 { color: $color-gray-mid; font-size: 1.6rem; margin-top: 0; letter-spacing: .125em; text-align: center; }
+        h1, h2 { line-height: 1; text-align: center; }
+
+        h1 { font-size: 4rem; margin-bottom: 0; margin-top: .5em; }
+        h2 { color: $color-gray-mid; font-size: 1.6rem; margin-top: 0; letter-spacing: .125em; }
 
         ul.web-links {
             align-items: center;
@@ -94,7 +99,7 @@ body {
 
             h2 {
                 border-bottom: 1px solid $color-gray-mid;
-                font-size: 1.4rem;
+                font-size: 1.5rem;
             }
 
             ul { margin-left: 0; padding-left: 1.25em; }
@@ -172,10 +177,10 @@ body {
     }
     main {
         max-width: none;
-        section { 
+            section { 
             padding: 0; 
             
-            h2 { color: black; font-size: 1rem; margin-bottom: 0; border-bottom: 2pt solid $color-gray-light; }
+            h2 { color: $color-gray-mid; font-size: 1.1rem; margin-bottom: 0; border-bottom: 1pt solid $color-gray-light; }
             dl, &#skills ul { margin-top: .5em; }
             dl dt { color: black; min-width: 50%; }
             dd.description ul { margin: .25em; }

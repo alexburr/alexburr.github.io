@@ -1,7 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:ital,wght@0,1..1000;1,1..1000&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=League+Gothic&display=swap");
 html {
   background-color: rgb(204, 204, 204);
-  font-family: "Lato", sans-serif;
+  font-family: "Sofia Sans", sans-serif;
   font-size: 14px;
   padding: 0;
 }
@@ -41,8 +43,8 @@ em, i {
 }
 
 h1, h2, h3 {
-  font-family: "Dosis", sans-serif;
-  font-weight: 600;
+  font-family: "League Gothic", sans-serif;
+  font-weight: 300;
   clear: both;
   text-transform: uppercase;
 }
@@ -59,18 +61,20 @@ header {
   flex-direction: column;
   padding-bottom: 1em;
 }
+header h1, header h2 {
+  line-height: 1;
+  text-align: center;
+}
 header h1 {
-  font-size: 3.2rem;
+  font-size: 4rem;
   margin-bottom: 0;
   margin-top: 0.5em;
-  text-align: center;
 }
 header h2 {
   color: rgb(102, 102, 102);
   font-size: 1.6rem;
   margin-top: 0;
   letter-spacing: 0.125em;
-  text-align: center;
 }
 header ul.web-links {
   align-items: center;
@@ -122,7 +126,7 @@ main section {
 }
 main section h2 {
   border-bottom: 1px solid rgb(102, 102, 102);
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 }
 main section ul {
   margin-left: 0;
@@ -242,10 +246,10 @@ main #skills ul li span {
     padding: 0;
   }
   main section h2 {
-    color: black;
-    font-size: 1rem;
+    color: rgb(102, 102, 102);
+    font-size: 1.1rem;
     margin-bottom: 0;
-    border-bottom: 2pt solid rgb(204, 204, 204);
+    border-bottom: 1pt solid rgb(204, 204, 204);
   }
   main section dl, main section#skills ul {
     margin-top: 0.5em;
@@ -258,3 +262,5 @@ main #skills ul li span {
     margin: 0.25em;
   }
 }
+
+/*# sourceMappingURL=resume.css.map */
